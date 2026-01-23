@@ -29,8 +29,10 @@ class AppTheme{
     ),
     inputDecorationTheme: InputDecorationTheme(
       contentPadding: const EdgeInsets.all(27),
+      border: _border(),
       enabledBorder: _border(),   //Maintain style of textfield when not clicked.
-      focusedBorder: _border(AppPallete.gradient2),   // Maintain style of textfield when textfield is clicked.
+      focusedBorder: _border(AppPallete.gradient2), 
+      errorBorder: _border(AppPallete.errorColor),  // Maintain style of textfield when textfield is clicked.
     ),
   );
 }
